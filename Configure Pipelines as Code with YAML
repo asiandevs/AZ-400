@@ -76,6 +76,6 @@ stages:
             ConnectionType: "AzureRM"
             azureSubscription: "get the ID from service connection <e.g.,82e214ab-e61f-47bb-a2d0-2f80f0736458>"
             appType: "webApp"
-            WebAppName: "eshoponWebYAML369825031"
+            WebAppName: "get the web app name <e.g.,eshoponWebYAML369825031>"
             packageForLinux: "$(Build.ArtifactStagingDirectory)/**/Web.zip"
             AppSettings: "-UseOnlyInMemoryDatabase true -ASPNETCORE_ENVIRONMENT Development"
